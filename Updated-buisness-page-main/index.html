@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hackerman Solutions - Securing Your Business</title>
+  <!-- Google Fonts for modern typography -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- Link to External CSS -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="Basic.webp" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Hackerman Solutions</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="cta">Get a Free Quote</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Testing your Cybersecurity, One Step at a Time.</h1>
+      <p>Transform your ideas into digital success stories with our expert services.</p>
+      <a href="#services" class="btn">Explore Our Services</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->        
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Our Services</h2>
+      <div class="service-list">
+        <div class="service-item">
+          <h3>Hack Test</h3>
+          <p>Hack into and test the setup and security low level stuff.</p>
+        </div>
+        <div class="service-item">
+          <h3>Full hack and penetration testing</h3>
+          <p>Comprehensive security assessments to identify and mitigate vulnerabilities.</p>
+        </div>
+        <div class="service-item">
+          <h3>Rework of security protocols</h3>
+          <p>Expert advice and tailored strategies to navigate today’s tech-driven security flaws.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <h2>Our Work</h2>
+      <div class="portfolio-gallery">
+        <!-- Portfolio Item 1 -->
+        <div class="portfolio-item">
+          <a href="https://cheezymrp.netlify.app" target="_blank" rel="noopener noreferrer">
+            <img src="image.png" alt="Screenshot of Project 1">
+            <h3>Content Creator Page</h3>
+          </a>
+        </div>
+        <!-- Portfolio Item 2 -->
+        <div class="portfolio-item">
+          <a href="https://www.ourlife2010.com/" target="_blank" rel="noopener noreferrer">
+            <img src="LsImage.png" alt="Screenshot of Project 2">
+            <h3>Buisness Page Make Over</h3>
+          </a>
+        </div>
+        <!-- Portfolio Item 3 -->
+        <div class="portfolio-item">
+          <a href="#" target="_blank" rel="noopener noreferrer">
+            <img src="123.png" alt="Screenshot of Project 3">
+            <h3>Project 3</h3>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>
+        At Hackerman Solutions, we test the cybersecurity of your business. We strive to make your company as secure as possible and unhackable.
+      </p>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2>What Our Clients Say</h2>
+      <div class="testimonial-list">
+        <div class="testimonial-item">
+          <p>"Hackerman Solutions transformed our online security. Their professionalism and expertise are unparalleled!"</p>
+          <h4>Bradly</h4>
+        </div>
+        <div class="testimonial-item">
+          <p>"Thanks to their innovative solutions, our business experienced far less hack attempts. Highly recommended!"</p>
+          <h4>Emanul</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <form action="https://formspree.io/f/mpwpydva" method="post">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2023 Hackerman Solutions. All Rights Reserved.</p>
+      <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=61574146864590#" aria-label="Facebook">FB</a>
+        <a href="https://www.tiktok.com/@cheezymrp?is_from_webapp=1&sender_device=pc" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Smooth Scrolling for internal links -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+  
+</body>
+</html>
